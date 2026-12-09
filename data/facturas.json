@@ -82,5 +82,17 @@
     "fechaPago": null,
     "medioPago": null,
     "pdf": null
+  },
+  {
+    "id": 9,
+    "numero": "-",
+    "fecha": "2026-12-09",
+    "concepto": "Sacapanes",
+    "monto": 334850,
+    "estado": "pendiente",
+    "montoPagado": 0,
+    "fechaPago": null,
+    "medioPago": null,
+    "pdf": null
   }
 ]
