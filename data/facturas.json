@@ -65,8 +65,8 @@
     "fecha": "2026-11-29",
     "concepto": "Noviembre",
     "monto": 468000,
-    "estado": "pendiente",
-    "montoPagado": 0,
+    "estado": "pagada",
+    "montoPagado": 468000,
     "fechaPago": null,
     "medioPago": null,
     "pdf": null
