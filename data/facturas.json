@@ -70,5 +70,17 @@
     "fechaPago": null,
     "medioPago": null,
     "pdf": null
+  },
+  {
+    "id": 8,
+    "numero": "72",
+    "fecha": "2026-12-09",
+    "concepto": "Pulverizacion",
+    "monto": 220000,
+    "estado": "pendiente",
+    "montoPagado": 0,
+    "fechaPago": null,
+    "medioPago": null,
+    "pdf": null
   }
 ]
